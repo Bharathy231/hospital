@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LifeCare Hospital</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f9ff;
+}
+
+/* Header */
+
+header{
+    background:#0077b6;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Navigation */
+
+nav{
+    background:#023e8a;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+    transition:0.5s;
+}
+
+nav a:hover{
+    color:yellow;
+    letter-spacing:2px;
+}
+
+/* Hero Section */
+
+.hero{
+    background:url("https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200") no-repeat center;
+    background-size:cover;
+    height:450px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-text{
+    background:rgba(0,0,0,0.5);
+    color:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 30px;
+    background:#00b4d8;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+    transition:0.5s;
+}
+
+.btn:hover{
+    background:#0077b6;
+    transform:scale(1.1);
+}
+
+/* Section */
+
+section{
+    padding:50px;
+    text-align:center;
+}
+
+h2{
+    color:#023e8a;
+    margin-bottom:30px;
+}
+
+/* Cards */
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    transition:0.5s;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    border-radius:10px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #0077b6;
+}
+
+/* Doctor Section */
+
+.doctor{
+    width:250px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px gray;
+    transition:0.5s;
+}
+
+.doctor img{
+    width:100%;
+    height:250px;
+}
+
+.doctor:hover{
+    transform:scale(1.05);
+}
+
+/* Contact */
+
+.contact{
+    background:#caf0f8;
+}
+
+input,textarea{
+    width:60%;
+    padding:12px;
+    margin:10px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+input:hover,
+textarea:hover{
+    border:2px solid blue;
+}
+
+/* Footer */
+
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:30px;
+}
+
+input,textarea{
+width:90%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>LifeCare Hospital</h1>
+<p>24×7 Emergency | Best Healthcare Services</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Doctors</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<div class="hero-text">
+<h1>Your Health, Our Priority</h1>
+<p>Providing Quality Medical Care with Compassion</p>
+<button class="btn" onclick="alert('Appointment Booked Successfully!')">
+Book Appointment
+</button>
+</div>
+</div>
+
+<section>
+
+<h2>About Our Hospital</h2>
+
+<p>
+LifeCare Hospital provides world-class healthcare services with
+experienced doctors, advanced technology, and compassionate patient care.
+</p>
+
+</section>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=500">
+<h3>Emergency Care</h3>
+<p>24 Hours Emergency Medical Services.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=500">
+<h3>Laboratory</h3>
+<p>Advanced Diagnostic Laboratory.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500">
+<h3>Pharmacy</h3>
+<p>Quality Medicines Available 24×7.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Our Doctors</h2>
+
+<div class="container">
+
+<div class="doctor">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h3>Dr. John</h3>
+<p>Cardiologist</p>
+</div>
+
+<div class="doctor">
+<img src="https://randomuser.me/api/portraits/women/45.jpg">
+<h3>Dr. Sarah</h3>
+<p>Neurologist</p>
+</div>
+
+<div class="doctor">
+<img src="https://randomuser.me/api/portraits/men/65.jpg">
+<h3>Dr. David</h3>
+<p>Orthopedic</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Enter Name"><br>
+
+<input type="email" placeholder="Enter Email"><br>
+
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+
+<button class="btn">Submit</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>LifeCare Hospital</h3>
+
+<p>Email : lifecare@gmail.com</p>
+
+<p>Phone : +91 9876543210</p>
+
+<p>© 2026 LifeCare Hospital. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
